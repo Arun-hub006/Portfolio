@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arun K - Portfolio</title>
+    <meta name="description" content="Portfolio of Arun K, Computer vision enthusiast & Java Developer.">
+    <link href="assets/images (1).png" rel="icon" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="glass-nav">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-label">✨ Crafting Unique Digital Solutions</div>
+            <h1 class="glitch-title">Arun K</h1>
+            <p class="hero-subtitle">Computer vision enthusiast & Java Developer</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary glass-btn">View Projects</a>
+                <a href="#contact" class="btn btn-secondary glass-btn">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container glass-card about-card">
+            <div class="about-image">
+                <img src="assets/img.png" alt="Arun K" id="profile-img"
+                    onerror="this.onerror=null; this.src='https://via.placeholder.com/300x300/111111/FFFFFF?text=Arun+K';">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I'm a final-year student focused on computer vision and software development. I enjoy building
+                    practical AI systems and solving real-world problems using efficient algorithms.</p>
+                <a href="assets/Arun_K_Resume (1) (1).pdf" class="btn btn-primary" download>Download Resume (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills </h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <h3>Programming</h3>
+                    <p>Java, HTML , CSS, SQL</p>
+                </div>
+                 <div class="skill-card glass-card">
+                    <h3>AI Skills</h3>
+                    <p>Prompt Engineering</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <h3>Technologies</h3>
+                    <p>JDBC</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <h3>Tools</h3>
+                    <p>Git, VS Code, Antigravity, Eclipse, Postman</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <h3>Concepts</h3>
+                    <p>Core Java with OOPs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-card glass-card">
+                <div class="project-content">
+                    <h3>From Content to Practice</h3>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Vanilla JS</span>
+                        <span>HTML</span>
+                        <span>LLaMA Model</span>
+                        <span>SQLite</span>
+                        <span>Whisper</span>
+                    </div>
+                    <div class="project-details">
+                        <p><strong>Problem Statement:</strong> To develop a CLI tool or browser extension that converts
+                            educational videos or courses into structured practice tests with progressively difficult
+                            questions to promote active learning and knowledge retention.</p>
+                        <p><strong>Solution:</strong> Extracts key concepts from video transcripts or course materials
+                            and automatically generates practice questions ranging from easy to hard. Includes
+                            multi-language support for accessibility.</p>
+                        <p><strong>My Contribution:</strong>Handled audio-to-text processing using Whisper, frontend UI
+                            design, and debugging.</p>
+                        <p><strong>Impact:</strong>Improves active learning by turning passive video content into
+                            interactive assessments.</p>
+                        <p><strong>Results:</strong> "Successfully processed video content into structured quizzes."</p>
+                        <p><strong>GitHub Link :</strong> <a
+                                href="https://github.com/Shyam-Krishnan24/Learn-Sync"
+                                class="btn btn-secondary glass-btn">GitHub</a> </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements-section">
+        <div class="container">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card glass-card"
+                    onclick="openModal('assets/hackathon.jpg', 'Hackathon Domain Winner')">
+                    <h3>🏆 Hackathons</h3>
+                    <p><strong>Domain Winner</strong> (in Gujarat) on <em>From Content to Practice Statement</em></p>
+                </div>
+                <div class="achievement-card glass-card"
+                    onclick="openCertGallery(['assets/Java.pdf', 'assets/SQL.pdf'], ['Skill Rack Java Certificate', 'Skill Rack SQL Certificate'])">
+                    <h3>📜 Certifications</h3>
+                    <p>Skill Rack Java & SQL Certificates</p>
+                    <p class="small-text">Click to view all</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container glass-card contact-card">
+            <h2>Let's Connect</h2>
+            <p>Make it easy for people to reach me.</p>
+            <div class="contact-links">
+                <a href="mailto:23aids006@act.edu.in.com" class="contact-item">
+                    <span class="icon">📧</span> 23aids006@act.edu.in.com
+                </a>
+                <a href="https://www.linkedin.com/in/arun-k-6080913aa?utm_source=share_via&utm_content=profile&utm_medium=member_android.com/"
+                    target="_blank" class="contact-item">
+                    <span class="icon">💼</span> LinkedIn
+                </a>
+                <a href="https://github.com/Arun-hub006" target="_blank" class="contact-item">
+                    <span class="icon">🐙</span> github.com/Arun-hub006
+                </a>
+                <a href="tel:+917904314943" class="contact-item">
+                    <span class="icon">📱</span> +91 7904314943
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Arun K. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal for Certificates -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-container">
+            <div id="modalTabs" style="display: none; justify-content: center; gap: 10px; margin-bottom: 20px;"></div>
+            <img class="modal-content" id="modalImg" alt="Certificate" style="display: none;">
+            <iframe class="modal-content" id="modalPdf" style="display: none;" frameborder="0"></iframe>
+            <div id="caption"></div>
+            <a id="modalDownload" href="#" class="btn btn-primary" download
+                style="display: block; margin: 20px auto; width: fit-content;">Download Certificate</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
